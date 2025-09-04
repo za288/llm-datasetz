@@ -1,0 +1,5 @@
+هذا مثال بسيط لتدريب نموذج لغة كبيرة.
+النصوص يمكن أن تكون بالعربية أو الإنجليزية أو أي لغة أخرى.
+The model will learn patterns from these sentences.
+كلما زادت البيانات، تحسن أداء النموذج.
+Machine learning requires data, and more data usually means better performance.
